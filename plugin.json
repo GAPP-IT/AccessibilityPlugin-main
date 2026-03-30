@@ -1,0 +1,17 @@
+{
+  "name": "AccessibilityTools",
+  "description": "Accessibility plugin for improved readability and user experience",
+  "namespace": "AccessibilityTools",
+  "author": "plentymarkets GmbH",
+  "keywords": ["plentymarkets", "plugins", "accessibility", "wcag", "contrast", "font-size"],
+  "type": "template",
+  "require": [],
+  "serviceProvider": "AccessibilityTools\\Providers\\AccessibilityToolsServiceProvider",
+  "dataProviders": [
+    {
+      "key": "AccessibilityTools\\Containers\\AccessibilityToolsContainer",
+      "name": "Accessibility Tools",
+      "description": "Display accessibility toolbar for font size, contrast, and readability adjustments"
+    }
+  ]
+}

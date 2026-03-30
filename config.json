@@ -1,0 +1,64 @@
+[
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.enableToolbar",
+    "label": "Enable Accessibility Toolbar",
+    "type": "checkbox",
+    "default": true
+  },
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.toolbarPosition",
+    "label": "Toolbar Position",
+    "type": "dropdown",
+    "possibleValues": {
+      "bottom-right": "Bottom Right",
+      "bottom-left": "Bottom Left",
+      "top-right": "Top Right",
+      "top-left": "Top Left"
+    },
+    "default": "bottom-right"
+  },
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.defaultFontSize",
+    "label": "Default Font Size Increase (%)",
+    "type": "text",
+    "default": "0"
+  },
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.maxFontIncrease",
+    "label": "Maximum Font Size Increase (%)",
+    "type": "text",
+    "default": "50"
+  },
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.enableHighContrast",
+    "label": "Enable High Contrast Mode Option",
+    "type": "checkbox",
+    "default": true
+  },
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.enableLineSpacing",
+    "label": "Enable Line Spacing Adjustment",
+    "type": "checkbox",
+    "default": true
+  },
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.enableLetterSpacing",
+    "label": "Enable Letter Spacing Adjustment",
+    "type": "checkbox",
+    "default": true
+  },
+  {
+    "tab": "Accessibility Settings",
+    "key": "accessibility.savePreferences",
+    "label": "Remember User Preferences (LocalStorage)",
+    "type": "checkbox",
+    "default": true
+  }
+]
